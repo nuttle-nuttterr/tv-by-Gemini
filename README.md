@@ -2,8 +2,8 @@
 
 This playlist is automatically checked, perfectly categorized, A-Z sorted, completely deduplicated (1 link per channel), and updated every 6 hours.
 
-**Total LIVE Channels:** 605
-**Last Updated:** 2026-11-29 07:00:00 UTC
+**Total LIVE Channels:** 617
+**Last Updated:** 2026-11-29 20:20:40 UTC
 
 ## 📥 Playlist URL
 Use the **Copy button** in the top right corner of the box below. Paste it directly into your IPTV Player:
@@ -19,7 +19,7 @@ Use the **Copy button** in the top right corner of the box below. Paste it direc
 | Tamil Movies | 3 |
 | Tamil News | 9 |
 | Tamil Comedy | 1 |
-| Tamil Music | 3 |
+| Tamil Music | 2 |
 | Tamil Spiritual | 6 |
 | Tamil Kids | 1 |
 | English GEC | 1 |
@@ -29,8 +29,8 @@ Use the **Copy button** in the top right corner of the box below. Paste it direc
 | English Business News | 2 |
 | English Infotainment | 5 |
 | English Lifestyle | 3 |
-| English Kids | 5 |
+| English Kids | 4 |
 | Sports | 4 |
-| Local Channels | 40 |
-| Tamil Local Channels | 491 |
+| Local Channels | 41 |
+| Tamil Local Channels | 504 |
 | Tamil IPTV Channels | 6 |
